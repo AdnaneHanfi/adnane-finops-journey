@@ -5,7 +5,7 @@ Transitioning from Financial Audit (PwC Casablanca) to Cloud FinOps / Cost Archi
 ## About me
 - 3 years PwC financial audit experience (investment funds)
 - Trilingual FR / EN / AR
-- Permanent Resident — Ottawa, Canada
+- Based in Ottawa, Canada
 
 ## Certifications roadmap
 - [ ] AWS Cloud Practitioner — target May 22, 2026
